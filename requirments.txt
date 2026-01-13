@@ -1,0 +1,9 @@
+
+groq
+faiss-cpu
+sentence-transformers
+pandas
+openpyxl
+numpy
+python-dotenv
+scikit-learn

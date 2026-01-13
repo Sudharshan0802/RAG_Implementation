@@ -1,0 +1,20 @@
+# env / secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# local build artifacts
+chunks.pkl
+faiss_index
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
